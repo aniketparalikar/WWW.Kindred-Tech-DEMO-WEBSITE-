@@ -1,0 +1,6 @@
+{
+  "name": "Kindred Tech",
+  "description": "Simple phones and everyday accessories explained in plain English, with unlocked devices, a 30-day home trial, and free 1-on-1 setup help.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

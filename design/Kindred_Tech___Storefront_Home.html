@@ -1,0 +1,624 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kindred Tech — Simple Phones &amp; Everyday Accessories</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1786db63eea58098===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#134231',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#2D5A47',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#A23E18',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE8',
+        'on-secondary-container': '#5C1900',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F1D24',
+        'surface-container-low': '#F7FEF9',
+        'surface-container': '#E8EFEA',
+        'surface-container-high': '#DCE5DE',
+        'on-surface-variant': '#414944',
+        'outline': '#717974',
+        'outline-variant': '#C0C8C2',
+        'inverse-surface': '#243239',
+        'inverse-on-surface': '#F3FAFF',
+        'success': '#006D3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#C3FFD0',
+        'on-success-container': '#00210D',
+        'warning': '#9B4500',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDBCA',
+        'on-warning-container': '#331200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Source Serif 4"', 'sans-serif'],
+        'headline': ['"Source Serif 4"', 'sans-serif'],
+        'title': ['"Karla"', 'sans-serif'],
+        'body': ['"Karla"', 'sans-serif'],
+        'label': ['"Karla"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <!-- Top Storefront Utility Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <!-- Left Brand Mark -->
+        <a href="#top" class="inline-flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-primary text-on-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">smartphone</span>
+          </span>
+          <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Kindred Tech</span>
+        </a>
+
+        <!-- Centered Uppercase Category Links -->
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#phones" class="font-label text-label-md uppercase text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">Phones</a>
+          <a href="#accessories" class="font-label text-label-md uppercase text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">Accessories</a>
+          <a href="#catalog" data-quick-filter="easy" class="font-label text-label-md uppercase text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">Easy Picks</a>
+          <a href="#help" class="font-label text-label-md uppercase text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">Help &amp; Setup</a>
+        </nav>
+
+        <!-- Right Cart Utility -->
+        <div class="flex items-center gap-gutter-md">
+          <a href="#help" class="hidden lg:inline-flex items-center gap-gutter-xs font-label text-label-md text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">call</span>
+            <span class="tabular-nums">(800) 555-0194</span>
+          </a>
+          <button id="open-bag-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-sm hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Bag (<span id="bag-count" class="tabular-nums">0</span>)</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- Crisp White Canvas: Framed Asymmetric Split Hero -->
+      <section class="bg-surface py-section md:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="border border-outline-variant rounded-lg bg-surface p-gutter-lg md:p-gutter-xl">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+              <!-- Left Copy & Quick-Need Stack -->
+              <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+                <div class="flex flex-col gap-gutter-md">
+                  <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">Simple phones &amp; helpful gear for every age.</h1>
+                  <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">Clear screens, loud speakers, and sturdy everyday accessories—explained in plain English with free phone setup help.</p>
+                </div>
+
+                <!-- Primary & Secondary Capsule CTAs -->
+                <div class="flex flex-wrap items-center gap-gutter-md">
+                  <a href="#catalog" data-quick-filter="easy" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-md hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Shop easy phones</span>
+                  </a>
+                  <a href="#help" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center rounded-full bg-surface text-on-surface border border-outline-variant px-gutter-lg py-gutter-md hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Free setup help</span>
+                  </a>
+                </div>
+
+                <!-- Quick-Jump Need Rows -->
+                <div class="pt-gutter-md border-t border-outline-variant flex flex-col gap-gutter-sm">
+                  <span class="font-label text-label-md uppercase text-on-surface-variant" data-design-text-token="label-md">Start by what you need</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <a href="#catalog" data-quick-filter="easy" class="flex items-center justify-between py-gutter-sm px-gutter-md rounded bg-surface-container-low border border-outline-variant hover:border-primary transition-colors duration-state-change ease-state-change">
+                      <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Big-text &amp; loud-speaker phones</span>
+                      <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">arrow_forward</span>
+                    </a>
+                    <a href="#catalog" data-quick-filter="everyday" class="flex items-center justify-between py-gutter-sm px-gutter-md rounded bg-surface-container-low border border-outline-variant hover:border-primary transition-colors duration-state-change ease-state-change">
+                      <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Everyday smartphones for family</span>
+                      <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">arrow_forward</span>
+                    </a>
+                    <a href="#catalog" data-quick-filter="accessories" class="flex items-center justify-between py-gutter-sm px-gutter-md rounded bg-surface-container-low border border-outline-variant hover:border-primary transition-colors duration-state-change ease-state-change">
+                      <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Cases, cords &amp; bedside docks</span>
+                      <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">arrow_forward</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Tilted Instant-Print Snapshot Showcase -->
+              <div class="lg:col-span-7">
+                <div class="bg-surface-container rounded-md p-gutter-lg md:p-gutter-xl relative overflow-hidden">
+                  <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-lg items-center">
+                    <!-- Main Tilted Print Frame -->
+                    <figure class="sm:col-span-8 bg-surface p-gutter-sm pb-gutter-lg border border-outline-variant rounded-none -rotate-2">
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPicgykxxSq7Zu4WdfnVpMol8yL3HlggWpg-EGSDqDeSdUHE5_vrtqzKy6KnlynkS65Gorv1lfSjY0MjL85uC6aTss9lcLj4i1f2jXlmZl0t28CT1TDa5hQeD1jXBv1ogx70ivt5hxUFd4PSRB9kfbP9WpWC6OrmfqTny5DZBnEyxliT03sTpMoIjAR0oT9JD01Ox8VLnjI6ewF1k_g44MhH3_5iKsPULhnCsV0mNT-qe6SgoJcKXw" alt="Minimalist smartphone resting on a sunlit oak kitchen table beside reading glasses" class="w-full aspect-[4/3] object-cover rounded-none" data-stitch-original-src="27db0f22a8ddb984===../../images/hero_lifestyle.jpg">
+                      <figcaption class="pt-gutter-sm font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">
+                        Bright, glare-free screens built for indoor &amp; outdoor reading
+                      </figcaption>
+                    </figure>
+
+                    <!-- Secondary Overlapping Print Frame -->
+                    <figure class="sm:col-span-4 bg-surface p-gutter-sm pb-gutter-lg border border-outline-variant rounded-none rotate-2">
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIpjX_2Ssgy-fbq19_AKlrcJyE2rOPl1_2ePWeRF0XWMB-lnUwfLYXTNwLnZQTG6NKdOWAaI1XsW3ZSo99cZFEeF6JN_BIvlXn9rSKm1vaA0wtc_pcVJ0UJHqcODVAJWU_8k8C-bMmrM8c2YP_Y6S5yN_83ZaBhFjV5G0_IR6q2yZ_rNxZI3fXuhWC1Rrx29de23fOBfrGGf1lJQzcQhLS74VAs0wLIETSWXPuIq5QcKtI9Nh3qwhGZVW6wUtlwQ" alt="Grandmother and granddaughter smiling while looking at a phone together" class="w-full aspect-square object-cover rounded-none" data-stitch-original-src="096fd987b1d92a73===../../images/hero_family_snapshot.jpg">
+                      <figcaption class="pt-gutter-sm font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">
+                        Ready to call out of the box
+                      </figcaption>
+                    </figure>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pastel Sage Catalog Shelf -->
+      <section id="catalog" class="bg-surface-container py-section md:py-section-lg border-t border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-section">
+
+          <!-- Filter Bar -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Pick a phone or essential</h2>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">Every device ships unlocked with a 30-day home trial and printed large-type guide.</p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter catalog">
+              <button data-filter="all" data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="true" class="filter-chip inline-flex items-center justify-center rounded-full bg-primary text-on-primary border border-primary px-gutter-md py-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-md" data-design-text-token="label-md">All Items</span>
+              </button>
+              <button data-filter="easy" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" class="filter-chip inline-flex items-center justify-center rounded-full bg-surface text-on-surface border border-outline-variant px-gutter-md py-gutter-sm hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-md" data-design-text-token="label-md">Easy Phones</span>
+              </button>
+              <button data-filter="everyday" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" class="filter-chip inline-flex items-center justify-center rounded-full bg-surface text-on-surface border border-outline-variant px-gutter-md py-gutter-sm hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-md" data-design-text-token="label-md">Everyday Phones</span>
+              </button>
+              <button data-filter="accessories" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" class="filter-chip inline-flex items-center justify-center rounded-full bg-surface text-on-surface border border-outline-variant px-gutter-md py-gutter-sm hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-md" data-design-text-token="label-md">Accessories</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Row 1: Phones (3 Columns) -->
+          <div id="phones" class="catalog-group flex flex-col gap-gutter-lg" data-group="phones">
+            <div class="flex items-baseline justify-between border-b border-outline-variant pb-gutter-sm">
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">New Mobile Phones</h3>
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Unlocked for any carrier</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+              <!-- Phone 1 -->
+              <article data-category="easy" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full flex flex-col justify-between bg-surface border border-outline-variant rounded p-gutter-lg gap-gutter-md">
+                <div class="flex flex-col gap-gutter-md">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCaiploN5ykO-IzkCYaeqUOQSKJSsOuI1JNrw-JtvextzJfnRou8byS6NO7QHfatkfWvubKrkdLcQwO2ry67a77dsC0l10xmfos3qcBdo31pw285dkYbP6YDwIU2mQICKoo6ASObASHWS1W8r4rbHdwv_gnAVwp77X2WkMpytK3tgWnMv62Jo8Ewt3O9gA9OBjFaUMcD58ZaDX3R2Bj2LydHvSLuxhAu0GfOt2xHB_ZCfsWUFGttU2VObo" alt="Kindred ClearPhone 5 in matte sage green with large home icons" class="w-full aspect-[4/3] object-cover rounded-sm border border-outline-variant" data-stitch-original-src="962dc13477b82ac1===../../images/phone_clearphone.jpg">
+                  <header class="flex items-start justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <span class="font-label text-label-sm uppercase text-secondary" data-design-text-token="label-sm">Most Popular</span>
+                      <h4 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Kindred ClearPhone 5</h4>
+                    </div>
+                    <span class="font-title text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">$249</span>
+                  </header>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Extra-loud speaker, large-print menu mode, and 3-day battery life.</p>
+                </div>
+                <footer class="pt-gutter-sm">
+                  <button type="button" data-add-id="clearphone-5" data-add-name="Kindred ClearPhone 5" data-add-price="249" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-md hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Add to bag</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Phone 2 -->
+              <article data-category="everyday" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full flex flex-col justify-between bg-surface border border-outline-variant rounded p-gutter-lg gap-gutter-md">
+                <div class="flex flex-col gap-gutter-md">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAu0zyXk2wEnLmBqLfJBH9mmYT4Tv3eF3euTHv4qUxgWBu_OLbJ2Dy4ub825zPTSYowjnlhK4uk1A8SCATpO5saFtJCyj9aDcgr9rXyo6BiJXmuYOpzav8igF6qyVKIrMS9PxMdt4AM2h3fQhZJEoCnuvfh2bnVtR_fVhs2FFxEYd4oV2xpXTvw98dFRvahigcwnWu967Wr1nhl-SFEewCzQzWXb_kJTVs7S-Div2JjyR8anyXfrTBvvA" alt="Kindred Everyday 12 brushed aluminum smartphone" class="w-full aspect-[4/3] object-cover rounded-sm border border-outline-variant" data-stitch-original-src="a5ce547a799d4685===../../images/phone_everyday.jpg">
+                  <header class="flex items-start justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">All-Around Pick</span>
+                      <h4 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Kindred Everyday 12</h4>
+                    </div>
+                    <span class="font-title text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">$449</span>
+                  </header>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Sharp family camera, fast charging, and an easy-to-read 6.4-inch screen.</p>
+                </div>
+                <footer class="pt-gutter-sm">
+                  <button type="button" data-add-id="everyday-12" data-add-name="Kindred Everyday 12" data-add-price="449" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-md hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Add to bag</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Phone 3 -->
+              <article data-category="easy" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full flex flex-col justify-between bg-surface border border-outline-variant rounded p-gutter-lg gap-gutter-md">
+                <div class="flex flex-col gap-gutter-md">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdtDwc6rraNQ_DZ5jjwXRSErCnXa_FnxA6KiZp7fibuus3GFeBlcIAYY7lW2G6PptG6UFeZKJuWOMHj1ypL9asU0nc_pdvTuVYrDNAfCKeuPLXMaw1vBiKTQv0TjAb9FBdATZ78X1pOUWfV6i67pwP0dH4zKgq6maPv4rSwjmCm7p9WhjNX7xXsZKfYlT0SdSO-EQqBFLlM63Cq2sxr0ysTr1iJYKxbUhc2LXZLiSSL7RFJlQ" alt="Kindred Flip Classic charcoal flip phone with large physical keypad" class="w-full aspect-[4/3] object-cover rounded-sm border border-outline-variant" data-stitch-original-src="6b5d22250e589713===../../images/phone_flip.jpg">
+                  <header class="flex items-start justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Physical Keys</span>
+                      <h4 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Kindred Flip Classic</h4>
+                    </div>
+                    <span class="font-title text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">$149</span>
+                  </header>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Real raised keypad buttons, one-touch emergency dial, and loud ringtone.</p>
+                </div>
+                <footer class="pt-gutter-sm">
+                  <button type="button" data-add-id="flip-classic" data-add-name="Kindred Flip Classic" data-add-price="149" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-md hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Add to bag</span>
+                  </button>
+                </footer>
+              </article>
+            </div>
+          </div>
+
+          <!-- Row 2: Everyday Accessories (4 Columns) -->
+          <div id="accessories" class="catalog-group flex flex-col gap-gutter-lg" data-group="accessories">
+            <div class="flex items-baseline justify-between border-b border-outline-variant pb-gutter-sm">
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Everyday Accessories</h3>
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Built for grip &amp; easy charging</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+              <!-- Accessory 1 -->
+              <article data-category="accessories" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full flex flex-col justify-between bg-surface border border-outline-variant rounded p-gutter-lg gap-gutter-md">
+                <div class="flex flex-col gap-gutter-md">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdX4hsI-dMMcUsjiz_aYiNP2qnMU0ahbLERjVzch9mMg5P4jgzxNIuNwIGjWGbQAgPBeE4ezGSXR4Rg-eUmPPNsMhyTdA28b9c8Zg2RV-MYpZDHOF86ESIxrUBcQ32mDIFSleWMVETQWJE1FgCUNe72MTFLcoG9lBKV2AaO9uz54fqxaUyXHc-hkoVE1eQkBXARGKHCjkasL3lUQXBF57bNhS4J-MR4kH9V75vomHayIU" alt="Matte terracotta soft-grip silicone phone case" class="w-full aspect-[4/3] object-cover rounded-sm border border-outline-variant" data-stitch-original-src="a2f1bfd318680ac6===../../images/acc_case.jpg">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <h4 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Easy-Grip Silicone Case</h4>
+                    <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">$24</span>
+                  </header>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Soft non-slip texture with raised edges to guard your screen.</p>
+                </div>
+                <footer class="pt-gutter-sm">
+                  <button type="button" data-add-id="silicone-case" data-add-name="Easy-Grip Silicone Case" data-add-price="24" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-md py-gutter-sm hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Add to bag</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Accessory 2 -->
+              <article data-category="accessories" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full flex flex-col justify-between bg-surface border border-outline-variant rounded p-gutter-lg gap-gutter-md">
+                <div class="flex flex-col gap-gutter-md">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD5QV3ZAsO9sEtiAreX6xoZM9vRy8ovSXPZy7vE5Ug8TB1KS7_9qSea3Iim-WGB0FRH3832oOn71h8CThTOqOO2KPM5uz-gagmZ0ItTMRu29ZIHIEkvK7sT-oeILHV8FEXn7d3eOWg4dAU3Ns33_ONA5uYiz0gX4gAE3TwlDaWqB0ziCOVmczfdn-6kdMW3gF_r7gCUBVGs25CRHsg5OSK5vHtKjeRMFnaEsSCCczsRo2sBww" alt="Woven sage-green 6-foot braided USB-C charging cable" class="w-full aspect-[4/3] object-cover rounded-sm border border-outline-variant" data-stitch-original-src="7d54b1d8d27ca7d8===../../images/acc_cable.jpg">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <h4 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Braided 6ft USB-C Cable</h4>
+                    <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">$19</span>
+                  </header>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Extra-long cord with wide easy-hold plugs that resist fraying.</p>
+                </div>
+                <footer class="pt-gutter-sm">
+                  <button type="button" data-add-id="braided-cable" data-add-name="Braided 6ft USB-C Cable" data-add-price="19" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-md py-gutter-sm hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Add to bag</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Accessory 3 -->
+              <article data-category="accessories" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full flex flex-col justify-between bg-surface border border-outline-variant rounded p-gutter-lg gap-gutter-md">
+                <div class="flex flex-col gap-gutter-md">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmHZAPgMxDfLVoDSqm9S3gqPln_qeB9ZcNL51nd2DDB9teApTAFjBvA_pQOqfUCHz8TY4qEVJN4jvGIj2UE8D9agjipO7c-q-gFMY-3JbzF1YU342Ks7KbOsHMmsfwzpZ51nu09W0ZjF2kDWaJbSz0QdtC_U8_4wapuHynMYm7A8qjOpD_13c5dVToJ0cMQdU7_OzTjinnYCpnv0AXB0upVkUSvuwej0cgthb1DqDFx1hB" alt="Light oak and aluminum upright bedside charging stand" class="w-full aspect-[4/3] object-cover rounded-sm border border-outline-variant" data-stitch-original-src="32e5579cdf592d03===../../images/acc_dock.jpg">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <h4 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Bedside Charging Dock</h4>
+                    <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">$39</span>
+                  </header>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Set your phone down to charge—no fumbling with tiny plugs.</p>
+                </div>
+                <footer class="pt-gutter-sm">
+                  <button type="button" data-add-id="charging-dock" data-add-name="Bedside Charging Dock" data-add-price="39" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-md py-gutter-sm hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Add to bag</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Accessory 4 -->
+              <article data-category="accessories" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full flex flex-col justify-between bg-surface border border-outline-variant rounded p-gutter-lg gap-gutter-md">
+                <div class="flex flex-col gap-gutter-md">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfrOZl2Q-QjWVwh1b8TBKMRl1ntj3VLJFAEkaLb-i-SlZxPSQpwCTPAHXIOlRL0NrQRcDj4IVEn8wiqOP5LtLjbtjBCQwzjyddKOAE_e-_trZWdBhavuyFyoZ7oF-iDpLhAVUCei-X5DY5JdY4H2fYtLFGEx1DkXcpIHh-TAolbb6JJQ_Mm2wyUHHzvX4QVpbWwD4QyTM8sfauyN__hxWmx9NLeT0sUdn6SJQU6AJeqlwTyYEJ" alt="Matte cream wireless earbuds in an open pebble charging case" class="w-full aspect-[4/3] object-cover rounded-sm border border-outline-variant" data-stitch-original-src="64cead0ef4c667ba===../../images/acc_earbuds.jpg">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <h4 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Clear-Voice Earbuds</h4>
+                    <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">$59</span>
+                  </header>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">One-tap pairing and crisp voice clarity for calls and podcasts.</p>
+                </div>
+                <footer class="pt-gutter-sm">
+                  <button type="button" data-add-id="clear-earbuds" data-add-name="Clear-Voice Earbuds" data-add-price="59" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-md py-gutter-sm hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Add to bag</span>
+                  </button>
+                </footer>
+              </article>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Unboxed Paper: Friendly Support & Setup Promise -->
+      <section id="help" class="bg-surface py-section md:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="max-w-prose flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Need a hand choosing or setting up?</h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">Real people answer our support line every day—no automated mazes or rushed scripts.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl pt-gutter-md border-t border-outline-variant">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">support_agent</span>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Free 1-on-1 Setup Call</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">We walk you through moving your contacts, photos, and favorite apps at your own pace.</p>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">verified_user</span>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">30-Day Home Trial</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Try any phone or accessory at home. Return it for a full refund with zero restocking fees.</p>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">menu_book</span>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Large-Print Quick Guides</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Every order includes an illustrated, easy-to-read paper booklet right in the box.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Storefront Footer -->
+    <footer class="bg-surface border-t border-outline-variant py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Kindred Tech</span>
+          <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Simple phones &amp; everyday accessories · Mon–Sat 8am–8pm</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#phones" class="font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">Phones</a>
+          <a href="#accessories" class="font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">Accessories</a>
+          <a href="#help" class="font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">Setup Help</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Slide-Over Shopping Bag Drawer -->
+  <div id="bag-backdrop" hidden class="fixed inset-0 z-40 bg-inverse-surface/40 flex justify-end">
+    <aside aria-label="Shopping bag" class="w-full max-w-md bg-surface text-on-surface h-full border-l border-outline-variant p-gutter-lg flex flex-col justify-between">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Your Bag</h2>
+          <button id="close-bag-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close bag" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface text-on-surface border border-outline-variant hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div id="bag-items" class="flex flex-col gap-gutter-md">
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Your bag is empty. Add a phone or accessory to get started.</p>
+        </div>
+      </div>
+
+      <div class="border-t border-outline-variant pt-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Subtotal</span>
+          <span id="bag-subtotal" class="font-title text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">$0</span>
+        </div>
+        <button id="checkout-btn" type="button" class="w-full inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-md hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Continue to checkout</span>
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    (function () {
+      var bag = {};
+      var filterChips = document.querySelectorAll('.filter-chip');
+      var quickFilters = document.querySelectorAll('[data-quick-filter]');
+      var productCards = document.querySelectorAll('.product-card');
+      var catalogGroups = document.querySelectorAll('.catalog-group');
+      var bagCountEl = document.getElementById('bag-count');
+      var bagBackdrop = document.getElementById('bag-backdrop');
+      var bagItemsEl = document.getElementById('bag-items');
+      var bagSubtotalEl = document.getElementById('bag-subtotal');
+      var openBagBtn = document.getElementById('open-bag-btn');
+      var closeBagBtn = document.getElementById('close-bag-btn');
+
+      function applyFilter(filter) {
+        filterChips.forEach(function (chip) {
+          var isActive = chip.getAttribute('data-filter') === filter;
+          chip.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+          if (isActive) {
+            chip.classList.remove('bg-surface', 'text-on-surface', 'border-outline-variant', 'hover:bg-surface-container-high');
+            chip.classList.add('bg-primary', 'text-on-primary', 'border-primary');
+          } else {
+            chip.classList.remove('bg-primary', 'text-on-primary', 'border-primary');
+            chip.classList.add('bg-surface', 'text-on-surface', 'border-outline-variant', 'hover:bg-surface-container-high');
+          }
+        });
+
+        productCards.forEach(function (card) {
+          var cat = card.getAttribute('data-category');
+          var show = filter === 'all' || cat === filter;
+          card.hidden = !show;
+        });
+
+        catalogGroups.forEach(function (group) {
+          var visibleInGroup = group.querySelectorAll('.product-card:not([hidden])').length;
+          group.hidden = visibleInGroup === 0;
+        });
+      }
+
+      filterChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          applyFilter(chip.getAttribute('data-filter'));
+        });
+      });
+
+      quickFilters.forEach(function (link) {
+        link.addEventListener('click', function () {
+          applyFilter(link.getAttribute('data-quick-filter'));
+        });
+      });
+
+      function renderBag() {
+        var keys = Object.keys(bag);
+        var totalQty = 0;
+        var subtotal = 0;
+
+        if (keys.length === 0) {
+          bagItemsEl.innerHTML = '<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Your bag is empty. Add a phone or accessory to get started.</p>';
+          bagCountEl.textContent = '0';
+          bagSubtotalEl.textContent = '$0';
+          return;
+        }
+
+        var html = '';
+        keys.forEach(function (id) {
+          var item = bag[id];
+          totalQty += item.qty;
+          subtotal += item.price * item.qty;
+          html += '<div class="flex items-center justify-between gap-gutter-md border border-outline-variant rounded p-gutter-md">' +
+            '<div class="flex flex-col gap-gutter-xs">' +
+              '<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">' + item.name + '</span>' +
+              '<span class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">$' + item.price + ' each</span>' +
+            '</div>' +
+            '<div class="flex items-center gap-gutter-sm">' +
+              '<button type="button" data-qty-id="' + id + '" data-delta="-1" aria-label="Decrease quantity" class="w-9 h-9 rounded-full border border-outline-variant inline-flex items-center justify-center hover:bg-surface-container">−</button>' +
+              '<span class="font-title text-title-md tabular-nums" data-design-text-token="title-md">' + item.qty + '</span>' +
+              '<button type="button" data-qty-id="' + id + '" data-delta="1" aria-label="Increase quantity" class="w-9 h-9 rounded-full border border-outline-variant inline-flex items-center justify-center hover:bg-surface-container">+</button>' +
+            '</div>' +
+          '</div>';
+        });
+
+        bagItemsEl.innerHTML = html;
+        bagCountEl.textContent = String(totalQty);
+        bagSubtotalEl.textContent = '$' + subtotal;
+
+        bagItemsEl.querySelectorAll('[data-qty-id]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var id = btn.getAttribute('data-qty-id');
+            var delta = parseInt(btn.getAttribute('data-delta'), 10);
+            if (!bag[id]) return;
+            bag[id].qty += delta;
+            if (bag[id].qty <= 0) delete bag[id];
+            renderBag();
+          });
+        });
+      }
+
+      document.querySelectorAll('.add-to-bag-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var id = btn.getAttribute('data-add-id');
+          var name = btn.getAttribute('data-add-name');
+          var price = parseInt(btn.getAttribute('data-add-price'), 10);
+          if (!bag[id]) {
+            bag[id] = { name: name, price: price, qty: 0 };
+          }
+          bag[id].qty += 1;
+          renderBag();
+
+          var label = btn.querySelector('[data-design-text-token="label-lg"]');
+          if (label) {
+            label.textContent = 'Added to bag';
+            setTimeout(function () {
+              label.textContent = 'Add to bag';
+            }, 1200);
+          }
+        });
+      });
+
+      openBagBtn.addEventListener('click', function () {
+        bagBackdrop.hidden = false;
+      });
+
+      closeBagBtn.addEventListener('click', function () {
+        bagBackdrop.hidden = true;
+      });
+
+      bagBackdrop.addEventListener('click', function (e) {
+        if (e.target === bagBackdrop) {
+          bagBackdrop.hidden = true;
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
